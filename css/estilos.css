@@ -1,0 +1,206 @@
+/*Autor: Juan Pablo Benitez
+Numero de estudiante: 324592
+Autor: Lucas Conde 
+Numero de estudiante: 340100*/
+
+
+#header {
+    background-color: #f9a370;
+    text-align: center;
+    padding-top: 50px;
+    font-size: 17px;
+    padding-top: 0;
+
+}
+#logo{
+    width: 230px;
+    height: 60px;
+    padding-left:20px ;
+}
+#header ul{
+    margin-top: 0;
+}
+
+#header li {
+    display: inline-block;
+    margin-right: 50px;
+    margin-top: 0;
+}
+h2 {
+    text-align: center;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 4px;
+    font-family: sans-serif;
+}
+.Descripcion {
+    background: #f6f1db;
+}
+
+.Descripcion h3 {
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 17px;
+}
+
+.Descripcion p {
+    font-size: 14.9px;
+    text-align: left;
+}
+
+.Estudiantes img{
+    width: 80px;
+    height: 80px;
+    margin-left: 10px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+}
+
+.Estudiantes label{
+    margin-left: 1%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 2%;
+}
+
+.Gestion {
+    background: #ffd388;
+}
+
+.Gestion h3 {
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 17px;
+}
+
+.Gestion_inputs_primeros label {
+    padding-right: 85px;
+}
+
+.Gestion_Label_padding {
+    padding-left: 3px;
+}
+
+.datos_temas h3 {
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.Gestion_preguntas h3 {
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+    padding-bottom: 1px;
+    margin-bottom: 10px;
+}
+
+#Gestion_tema {
+    padding-right: 12.7%;
+}
+
+#Gestion_nivel {
+    padding-right: 11.9%;
+}
+
+.Gestion_inputs_Ultimos label {
+    padding-right: 5%;
+}
+
+.Gestion_inputs_Ultimos select {
+    width: 14.1%;
+}
+
+table {
+    border: 2px black solid;
+    width: 100%;
+}
+
+th {
+    background-color: #f6f1db;
+    margin: 0px 100px;
+    border: 1px black solid;
+}
+
+td {
+    border: 1px black solid;
+}
+
+
+.Jugar {
+    background: #fddac6;
+}
+
+.Jugar h3 {
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.Jugar label {
+    padding-right: 80px;
+}
+
+.Jugar select {
+    width: 200px;
+}
+
+.Jugar_input {
+    width: 49px;
+}
+
+
+
+.Texto_pregunta h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #efe1ff;
+    font-weight: 10;
+}
+
+.Jugar_botones {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+#botonesForm button{
+    align-items: center;
+    padding: 10px 15px;
+    font-size: 15px;
+    color: #efe1ff;
+    margin: 0px 11px;
+    font-weight: 400;
+    border: 2px #fff solid;
+    width: auto;
+}
+
+.Jugar_final {
+    text-align: center;
+}
+
+.Jugar_final input {
+    margin-bottom: 20px;
+}
+
+.deshabilitar{
+    opacity: 0.5; 
+    pointer-events: none; 
+}
+
+.tabla-barra-lateral{
+    max-height: 250px; 
+    overflow-y: scroll;
+    position: relative;
+}
+
+th {
+    position: sticky;
+    top: 0;
+    z-index: 2; 
+}
